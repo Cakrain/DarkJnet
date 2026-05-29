@@ -1,0 +1,13 @@
+{
+  "name": "jdark-net",
+  "version": "1.0.0",
+  "description": "JDark.net Telegram benzeri sosyal mesajlaşma prototipi",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/validate.js"
+  },
+  "keywords": ["chat", "wallet", "social", "telegram", "jdark"],
+  "author": "JDark.net",
+  "license": "MIT"
+}
